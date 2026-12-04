@@ -264,6 +264,17 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .reference-list b { color: #263e56; font-size: 11px; }
 .reference-list small { margin-top: 4px; color: #77899a; font-size: 10px; }
 .reference-arrow { color: #2086c3; font-size: 18px; }
+.footer-bottom span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+.footer-bottom span:nth-child(2),
+.footer-bottom span:nth-child(3) {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
 
 @media (max-width: 900px) {
   .nav-wrap { gap: 15px; }.primary-nav { gap: 17px; }.nav-cta { display: none; }
